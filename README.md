@@ -6,11 +6,11 @@ Puerto Montt, Chile · Auditor interno en seis normas
 Trabajo entre el código y los procesos: desarrollo sobre un ERP, preparo datos y
 automatizaciones para gerencia y sostengo un sistema de gestión en seis normas.
 
-**[Portafolio](https://seiler18.github.io/)** ·
-**[Currículum](https://seiler18.github.io/Curriculo/)** ·
-**[Servicios ISO](https://seiler18.github.io/sistemas-gestion/)** ·
+**[Portafolio](https://jesusseiler.com/)** ·
+**[Currículum](https://jesusseiler.com/Curriculo/)** ·
+**[Servicios ISO](https://jesusseiler.com/sistemas-gestion/)** ·
 **[LinkedIn](https://www.linkedin.com/in/ichbinseiler)** ·
-**[Correo](mailto:ichbinseiler@gmail.com)**
+**[Correo](mailto:hola@jesusseiler.com)**
 
 ---
 
@@ -18,21 +18,22 @@ automatizaciones para gerencia y sostengo un sistema de gestión en seis normas.
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
-| **[Seregenera](https://seiler18.github.io/proyectos/seregenera/)** | Marketplace de turismo regenerativo en Colombia, con un socio | Next.js · MariaDB · TypeScript |
-| **[FinanzasMaker](https://seiler18.github.io/proyectos/finanzasmaker/)** | Gastos e ingresos leídos de los avisos del banco, sin pedir claves | Supabase · Kotlin · Vite |
-| **[VideoMaker](https://seiler18.github.io/proyectos/videomaker/)** | Editor de video con voz clonada y subtítulos palabra por palabra | React · Python · Remotion |
-| **[MusicMaker](https://seiler18.github.io/proyectos/musicmaker/)** | Estudio de música en el navegador | Web Audio · React · Python |
-| **[VentasMaker](https://seiler18.github.io/proyectos/ventasmaker/)** | Catálogo, caja e inventario de una tienda, sin mensualidad | JavaScript · Apps Script |
-| **[Vigía](https://seiler18.github.io/proyectos/vigia/)** | Temperatura, FPS y RAM a la vista en Windows | C# · WPF · .NET 10 |
-| **[ISO Toolkit](https://seiler18.github.io/proyectos/iso-toolkit/)** | Material abierto para implementar seis normas ISO en una pyme | Python · Markdown |
-| **[WebMaker](https://seiler18.github.io/proyectos/webmaker/)** | El taller con el que hago los sitios | Vite · Node.js |
-| **[Opciones S.A.](https://seiler18.github.io/OPCIONES/)** | Sitio corporativo de una empresa TI, con tema propio | WordPress · PHP |
-| **[CEDER SpA](https://seiler18.github.io/ceder/)** | Sitio de un centro de estudios regionales | Vite |
+| **[Seregenera](https://jesusseiler.com/proyectos/seregenera/)** | Marketplace de turismo regenerativo en Colombia, con un socio | Next.js · MariaDB · TypeScript |
+| **[FinanzasMaker](https://jesusseiler.com/proyectos/finanzasmaker/)** | Gastos e ingresos leídos de los avisos del banco, sin pedir claves | Supabase · Kotlin · Vite |
+| **[VideoMaker](https://jesusseiler.com/proyectos/videomaker/)** | Editor de video con voz clonada y subtítulos palabra por palabra | React · Python · Remotion |
+| **[MusicMaker](https://jesusseiler.com/proyectos/musicmaker/)** | Estudio de música en el navegador | Web Audio · React · Python |
+| **[VentasMaker](https://jesusseiler.com/proyectos/ventasmaker/)** | Catálogo, caja e inventario de una tienda, sin mensualidad | JavaScript · Apps Script |
+| **[Vigía](https://jesusseiler.com/proyectos/vigia/)** | Temperatura, FPS y RAM a la vista en Windows | C# · WPF · .NET 10 |
+| **[ISO Toolkit](https://jesusseiler.com/proyectos/iso-toolkit/)** | Material abierto para implementar seis normas ISO en una pyme | Python · Markdown |
+| **[WebMaker](https://jesusseiler.com/proyectos/webmaker/)** | El taller con el que hago los sitios | Vite · Node.js |
+| **[Calmaventura](https://calmaventura.jesusseiler.com/)** | Caminatas y ambientes de calma del sur de Chile, el sitio de mi canal | WebGL · Web Audio · Vite |
+| **[Opciones S.A.](https://jesusseiler.com/OPCIONES/)** | Sitio corporativo de una empresa TI, con tema propio | WordPress · PHP |
+| **[CEDER SpA](https://jesusseiler.com/ceder/)** | Sitio de un centro de estudios regionales | Vite |
 
 Con su ficha en el currículum:
-[Renginys](https://seiler18.github.io/Curriculo/projects/Renginys/), venta de
+[Renginys](https://jesusseiler.com/Curriculo/projects/Renginys/), venta de
 entradas con Webpay Plus y código QR, y
-[AppManagePets](https://seiler18.github.io/Curriculo/projects/AppManagePets/),
+[AppManagePets](https://jesusseiler.com/Curriculo/projects/AppManagePets/),
 registro con roles en Spring Boot.
 
 ---
@@ -48,15 +49,20 @@ registro con roles en Spring Boot.
   reproducidas.
 - **Automatización:** reportes que salen solos, alertas y el registro de
   consumos para ISO 14001.
+- **Contratos de arriendo:** a cargo del control administrativo y del cierre de
+  la cartera.
 - **Sistema de gestión:** auditor interno en ISO 9001, 14001, 45001, 27001,
   22301 y 20000-1, y miembro del comité.
+- **Seguridad de endpoints:** administración de la consola BitDefender, con los
+  equipos y sus módulos de protección.
+- **Identidades y plataforma:** Active Directory, GPO, Entra ID y SharePoint.
 
 **Nestlé** · Operario especializado y apoyo logístico · 2019 a 2023
 
 - Maquinaria de planta, digitalización del área de recepción, SharePoint y SAP.
 
 La historia completa, con sus documentos, en el
-[currículum](https://seiler18.github.io/Curriculo/#Experiencia).
+[currículum](https://jesusseiler.com/Curriculo/#Experiencia).
 
 ---
 
@@ -78,6 +84,8 @@ La historia completa, con sus documentos, en el
 ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![BitDefender](https://img.shields.io/badge/-BitDefender-ED1C24?logo=bitdefender&logoColor=white)
+![Active Directory](https://img.shields.io/badge/-Active%20Directory-0078D4)
 
 `Apache OFBiz` · `DB2 / AS-400` · `Power BI` · `Power Automate` · `Rocketbot` · `Playwright` · `SharePoint` · `SAP`
 
@@ -91,5 +99,5 @@ La historia completa, con sus documentos, en el
 - **Inglés C1**, EF SET
 
 <p align="center">
-  <img src="https://seiler18.github.io/Curriculo/assets/img/marca/isotipo.svg" alt="Logo de Jesús Seiler" width="150">
+  <img src="https://jesusseiler.com/Curriculo/assets/img/marca/isotipo.svg" alt="Logo de Jesús Seiler" width="150">
 </p>
